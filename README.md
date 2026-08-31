@@ -622,12 +622,7 @@ If you want to copy me that is a good place to start-->
 	👩🏾‍💻 My technology stacks:
 </summary>
     <br>
-    <details>
-    <summary>
-        🤓 Technologies that I know:
-    </summary>
-    <br>
-    All categories by descending order of knowledge:
+    All categories by descending order of knowledge; within each category the technologies I have worked with occasionally come after the ones I know well:
     <h5 align="center">Programming languages:</h5>
     <p align="center"> 
         <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src=".github/img/java.svg" alt="java" width="60" height="60"/> </a> 
@@ -636,7 +631,16 @@ If you want to copy me that is a good place to start-->
         <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src=".github/img/python.svg" alt="python" width="60" height="60"/> </a> 
         <a href="https://en.wikipedia.org/wiki/Assembly_language" target="_blank" rel="noreferrer"> <img src=".github/img/assembly.png" alt="assembly" width="60" height="60"/></a> 
         <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src=".github/img/javascript.svg" alt="javascript" width="60" height="60"/> </a> 
-        <a href="https://en.wikipedia.org/wiki/Batch_file" target="_blank" rel="noreferrer"> <img src=".github/img/ms-dos-batch-file.png" alt="assembly" width="60" height="60"/> </a> 
+        <a href="https://en.wikipedia.org/wiki/Batch_file" target="_blank" rel="noreferrer"> <img src=".github/img/ms-dos-batch-file.png" alt="assembly" width="60" height="60"/> </a>
+        <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src=".github/img/cpp.svg" alt="cplusplus" width="60" height="60"/> </a>
+        <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src=".github/img/csharp.svg" alt="csharp" width="60" height="60"/> </a>
+        <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src=".github/img/matlab.png" alt="matlab" width="60" height="60"/> </a>
+        <a href="https://learn.microsoft.com/en-us/powershell/" target="_blank" rel="noreferrer"> <img src=".github/img/powershell.png" alt="matlab" width="60" height="60"/> </a>
+        <a href="https://www.scala-lang.org/" target="_blank" rel="noreferrer"> <img src=".github/img/scala.png" alt="scala" width="60" height="60"/> </a>
+        <a href="https://dart.dev" target="_blank" rel="noreferrer"> <img src=".github/img/dart.svg" alt="dart" width="60" height="60"/> </a>
+        <a href="https://golang.org" target="_blank" rel="noreferrer"> <img src=".github/img/go.svg" alt="go" width="60" height="60"/> </a>
+        <a href="https://www.ruby-lang.org/en/" target="_blank" rel="noreferrer"> <img src=".github/img/ruby.png" alt="ruby" width="60" height="60"/> </a>
+        <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src=".github/img/typescript.svg" alt="typescript" width="60" height="60"/> </a>
     </p>
     <h5 align="center">Markup languages:</h5>
     <p align="center"> 
@@ -670,13 +674,30 @@ If you want to copy me that is a good place to start-->
 	</a> 
         <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src=".github/img/spring.svg" alt="spring" width="60" height="60"/> </a> 
         <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src=".github/img/flask.png" alt="flask" width="60" height="60"/> </a> 
-        <a href="https://www.zkoss.org" target="_blank" rel="noreferrer"> <img src=".github/img/zk.png" alt="flask" width="60" height="60"/> </a> 
+        <a href="https://www.zkoss.org" target="_blank" rel="noreferrer"> <img src=".github/img/zk.png" alt="flask" width="60" height="60"/> </a>
+        <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src=".github/img/django.svg" alt="django" width="60" height="60"/> </a>
+        <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src=".github/img/unity.svg" alt="unity" width="60" height="60"/> </a>
+        <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src=".github/img/pandas.svg" alt="pandas" width="60" height="60"/></a>
+        <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src=".github/img/flutter.svg" alt="flutter" width="60" height="60"/> </a>
+        <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src=".github/img/pytorch.svg" alt="pytorch" width="60" height="60"/> </a>
+        <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src=".github/img/nodejs.svg" alt="nodejs" width="60" height="60"/> </a>
+        <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src=".github/img/react.svg" alt="react" width="60" height="60"/> </a>
     </p>
     <h5 align="center">Databases:</h5>
     <p align="center"> 
         <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src=".github/img/postgresql.svg" alt="postgresql" width="60" height="60"/> </a>
         <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src=".github/img/redis.svg" alt="redis" width="60" height="60"/> </a> 
-        <a href="https://mariadb.org" target="_blank" rel="noreferrer"> <img src=".github/img/mariadb.png" alt="mariadb" width="60" height="60"/> </a> 
+        <a href="https://mariadb.org" target="_blank" rel="noreferrer"> <img src=".github/img/mariadb.png" alt="mariadb" width="60" height="60"/> </a>
+        <a href="https://www.h2database.com/html/tutorial.html" target="_blank" rel="noreferrer"> <img src=".github/img/h2.png" alt="h2" width="60" height="60"/> </a>
+        <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src=".github/img/mongodb.svg" alt="mongodb" width="60" height="60"/> </a>
+        <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src=".github/img/mysql.svg" alt="mysql" width="60" height="60"/> </a>
+        <a href="https://www.elastic.co/" target="_blank" rel="noreferrer">
+        <picture>
+        <source media="(prefers-color-scheme: dark)" srcset=".github/img/elastic_w.png">
+        <source media="(prefers-color-scheme: light)" srcset=".github/img/elasticsearch.png">
+        <img src=".github/img/elasticsearch.png" alt="elasticsearch" width="60" height="60"/>
+        </picture>
+        </a>
     </p>
     <h5 align="center">Operating Systems:</h5>
     <p align="center"> 
@@ -684,7 +705,14 @@ If you want to copy me that is a good place to start-->
         <a href="https://ubuntu.com/" target="_blank" rel="noreferrer"> <img src=".github/img/ubuntu.svg" alt="Ubuntu" width="60" height="60"/> </a> 
         <a href="https://www.microsoft.com/es-es/software-download/windows10" target="_blank" rel="noreferrer"> <img src=".github/img/windows.svg" alt="Windows" width="60" height="60"/> </a> 
         <a href="https://fedoraproject.org/" target="_blank" rel="noreferrer"> <img src=".github/img/fedora.svg" alt="Ubuntu" width="60" height="60"/> </a> 
-        <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src=".github/img/android.svg" alt="android" width="60" height="60"/> </a> 
+        <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src=".github/img/android.svg" alt="android" width="60" height="60"/> </a>
+        <a href="https://www.debian.org/" target="_blank" rel="noreferrer">
+        <picture>
+        <source media="(prefers-color-scheme: dark)" srcset=".github/img/debian_w.png">
+        <source media="(prefers-color-scheme: light)" srcset=".github/img/debian.png">
+        <img src=".github/img/debian.png" alt="debian" width="60" height="60"/>
+        </picture>
+        </a>
     </p>
     <h5 align="center">Platforms and hardware:</h5>
     <p align="center"> 
@@ -704,7 +732,8 @@ If you want to copy me that is a good place to start-->
             </picture>
 	</a> 
         <a href="https://en.wikipedia.org/wiki/Nintendo_Switch" target="_blank" rel="noreferrer"> <img src=".github/img/switch.png" alt="nintendo switch" width="60" height="60"/> </a> 
-        <a href="https://flipperzero.one/" target="_blank" rel="noreferrer"> <img src=".github/img/flipper0.webp" alt="flipper zero" width="60" height="60"/> </a> 
+        <a href="https://flipperzero.one/" target="_blank" rel="noreferrer"> <img src=".github/img/flipper0.webp" alt="flipper zero" width="60" height="60"/> </a>
+        <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src=".github/img/arduino.svg" alt="arduino" width="60" height="60"/> </a>
     </p>
     <h5 align="center">DevOps:</h5>
     <p align="center"> 
@@ -737,6 +766,7 @@ If you want to copy me that is a good place to start-->
                 <img src=".github/img/vercel.svg" alt="vercel" width="60" height="60"/> 
             </picture>
 	</a>
+        <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src=".github/img/kubernetes.svg" alt="kubernetes" width="60" height="60"/> </a>
     </p>
     <h5 align="center">Tools:</h5>
     <p align="center"> 
@@ -781,81 +811,14 @@ If you want to copy me that is a good place to start-->
           <img src=".github/img/microsoft-sharepoint.svg" alt="SharePoint" width="60" height="60"/>
         </a>
 	</a>
+        <a href="https://gradle.org/" target="_blank" rel="noreferrer"> <img src=".github/img/gradle.png" alt="gradle" width="60" height="60"/> </a>
     </p>
     <h5 align="center">Cloud & serverless:</h5>
     <p align="center"> 
         <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src=".github/img/aws.jpg" alt="aws" width="60" height="60"/> </a> 
-        <a href="https://workspace.google.com/" target="_blank" rel="noreferrer"> <img src=".github/img/google-workspace.svg" alt="Google Workspace" width="60" height="60"/> </a> 
-    </p> 
-    </details>
-    <details>
-    <summary>
-        🤔 Technologies that I have worked with:
-        </summary>
-        <br>
-        All categories by descending order of knowledge:
-        <h5 align="center">Programming languages:</h5>
-        <p align="center"> 
-            <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src=".github/img/cpp.svg" alt="cplusplus" width="60" height="60"/> </a> 
-            <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src=".github/img/csharp.svg" alt="csharp" width="60" height="60"/> </a> 
-            <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src=".github/img/matlab.png" alt="matlab" width="60" height="60"/> </a> 
-            <a href="https://learn.microsoft.com/en-us/powershell/" target="_blank" rel="noreferrer"> <img src=".github/img/powershell.png" alt="matlab" width="60" height="60"/> </a>
-            <a href="https://www.scala-lang.org/" target="_blank" rel="noreferrer"> <img src=".github/img/scala.png" alt="scala" width="60" height="60"/> </a> 
-            <a href="https://dart.dev" target="_blank" rel="noreferrer"> <img src=".github/img/dart.svg" alt="dart" width="60" height="60"/> </a> 
-            <a href="https://golang.org" target="_blank" rel="noreferrer"> <img src=".github/img/go.svg" alt="go" width="60" height="60"/> </a> 
-            <a href="https://www.ruby-lang.org/en/" target="_blank" rel="noreferrer"> <img src=".github/img/ruby.png" alt="ruby" width="60" height="60"/> </a> 
-            <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src=".github/img/typescript.svg" alt="typescript" width="60" height="60"/> </a> 
-        </p>
-        <h5 align="center">Frameworks:</h5>
-        <p align="center"> 
-            <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src=".github/img/django.svg" alt="django" width="60" height="60"/> </a> 
-            <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src=".github/img/unity.svg" alt="unity" width="60" height="60"/> </a> 
-            <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src=".github/img/pandas.svg" alt="pandas" width="60" height="60"/></a> 
-            <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src=".github/img/flutter.svg" alt="flutter" width="60" height="60"/> </a> 
-            <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src=".github/img/pytorch.svg" alt="pytorch" width="60" height="60"/> </a> 
-            <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src=".github/img/nodejs.svg" alt="nodejs" width="60" height="60"/> </a> 
-            <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src=".github/img/react.svg" alt="react" width="60" height="60"/> </a> 
-        </p>
-        <h5 align="center">Databases:</h5>
-        <p align="center"> 
-            <a href="https://www.h2database.com/html/tutorial.html" target="_blank" rel="noreferrer"> <img src=".github/img/h2.png" alt="h2" width="60" height="60"/> </a> 
-            <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src=".github/img/mongodb.svg" alt="mongodb" width="60" height="60"/> </a> 
-            <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src=".github/img/mysql.svg" alt="mysql" width="60" height="60"/> </a>
-            <a href="https://www.elastic.co/" target="_blank" rel="noreferrer"> 
-		<picture>
-	                <source media="(prefers-color-scheme: dark)" srcset=".github/img/elastic_w.png">
-			<source media="(prefers-color-scheme: light)" srcset=".github/img/elasticsearch.png">
-	                <img src=".github/img/elasticsearch.png" alt="elasticsearch" width="60" height="60"/> 
-            	</picture>
-	    </a>
-        </p>
-        <h5 align="center">Operating Systems:</h5>
-        <p align="center"> 
-            <a href="https://www.debian.org/" target="_blank" rel="noreferrer"> 
-	    	<picture>
-	                <source media="(prefers-color-scheme: dark)" srcset=".github/img/debian_w.png">
-			<source media="(prefers-color-scheme: light)" srcset=".github/img/debian.png">
-	                <img src=".github/img/debian.png" alt="debian" width="60" height="60"/> 
-            	</picture>
-	    </a> 
-        </p>
-        <h5 align="center">Platforms and hardware:</h5>
-        <p align="center"> 
-            <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src=".github/img/arduino.svg" alt="arduino" width="60" height="60"/> </a> 
-        </p>
-        <h5 align="center">DevOps:</h5>
-        <p align="center"> 
-            <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src=".github/img/kubernetes.svg" alt="kubernetes" width="60" height="60"/> </a> 
-        </p>
-        <h5 align="center">Tools:</h5>
-        <p align="center"> 
-            <a href="https://gradle.org/" target="_blank" rel="noreferrer"> <img src=".github/img/gradle.png" alt="gradle" width="60" height="60"/> </a> 
-        </p>
-        <h5 align="center">Cloud & serverless:</h5>
-        <p align="center"> 
-            <a href="https://cloud.google.com/" target="_blank" rel="noreferrer"> <img src=".github/img/google-cloud.png" alt="Google Cloud" width="60" height="60"/> </a> 
-        </p>
-    </details>
+        <a href="https://workspace.google.com/" target="_blank" rel="noreferrer"> <img src=".github/img/google-workspace.svg" alt="Google Workspace" width="60" height="60"/> </a>
+        <a href="https://cloud.google.com/" target="_blank" rel="noreferrer"> <img src=".github/img/google-cloud.png" alt="Google Cloud" width="60" height="60"/> </a>
+    </p>
 <br>
 </details>
 
