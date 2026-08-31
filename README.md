@@ -265,8 +265,10 @@ If you want to copy me that is a good place to start-->
         <li>The execution in Power Automate triggers a workflow in Microsoft Approvals, which requests the permission of the supervisors to run the requested execution with the requested parameters.</li>
         <li>If the supervisor approves the execution, a request is made in a Jenkins instance in an on-premises server to trigger an execution of the program.</li>
         <li>The Jenkins instance is secured by being behind an NGINX logical firewall that restricts all traffic coming into the server except for the request to trigger the workflow, in a specific endpoint. Only the IP of the workstation of the data steward has full access to the Jenkins endpoints.</li>
-        <li>The program uses OneDrive client for Linux to continuously sync the input files in Microsoft Sharepoint with the processed files by the program.</li>
-        <li>Currently, all components are deployed using Docker and a helper script manually.</li>
+        <li>The Python job retrieves the source documents from the HR SharePoints, where HR employees upload them, and cuts the pages that correspond to the requested employee and period.</li>
+        <li>When the execution finishes, an email is sent to the original requester and the resulting documentation is uploaded to a private SharePoint / OneDrive folder of that requester. The OneDrive client for Linux keeps the SharePoint inputs and the processed outputs in sync.</li>
+        <li>Components are packaged as Docker images and shipped through GitHub Actions and Jenkins pipelines.</li>
+        <li><i>Justicier Massiu</i> is an automation built on top of Justicier that accepts an Excel listing many Justicier requests at once, to speed up operations that need many requests in one go.</li>
       </ul>
       <h5 align="center">
         <br>
@@ -338,12 +340,14 @@ If you want to copy me that is a good place to start-->
         <img src=".github/img/eChempad.png" alt="eChempad logo" width="133" height="34"/>
     </p>
     <p align="center">
-    <a href="https://github.com/ICIQ-DMP/eChempad-public-mirror">Repository</a>
+    <a href="https://github.com/ICIQ-DMP/eChempad">Repository</a>
     </p>
     <i> September 2021 - Present </i>
     <ul>
         <li>Web platform to manage the life-cycle of data from experimental chemistry at <a href="https://www.iciq.org/"><i>Institut Català d'Investigació Química</i> (ICIQ)</a>.</li>
         <li>It currently allows the import of data from <a href="https://www.perkinelmer.com/libraries/sht_perkinelmer-signals-notebook-013433_01">Perkin-Elmer Signals notebook</a> and the export of this data into the <a href="https://dataverse.org/">Dataverse</a> of <a href="https://dataverse.csuc.cat/">CORA RDR</a>.</li>
+        <li>Java + Spring Boot + PostgreSQL back end with a ZK front end; deployed with Docker onto an on-premise server.</li>
+        <li>Contributed patches to <a href="https://github.com/IQSS/dataverse-client-java">IQSS/dataverse-client-java</a> to support the Dataverse integration.</li>
         <li>Check out <a href="https://iciq-dmp.github.io/">the documentation</a> to get started.</li>
     </ul>
     <h5 align="center"> <br> Used technologies: <br> 
@@ -421,6 +425,155 @@ If you want to copy me that is a good place to start-->
     </a>
     <a href="https://ubuntu.com/" target="_blank" rel="noreferrer"> <img src=".github/img/ubuntu.svg" alt="Ubuntu" width="60" height="60"/> </a>
     </h5>	
+    </details>
+    <details>
+      <summary id="project_Justifactu">
+        Justifactu
+      </summary>
+      <!--<p align="center">
+        <img src=".github/img/justifactu.png" alt="ICIQ-DMP / Justifactu logo"/>
+      </p>-->
+      <p align="center">
+        <a href="https://github.com/ICIQ-DMP/justifactu">Repository</a>
+      </p>
+      <p align="center">
+        <a href="https://iciq-dmp.github.io/justifactu-docs/">Web page</a>
+      </p>
+      <i> November 2025 - Present </i>
+      <ul>
+        <li>Microsoft Cloud Native application that periodically applies curation over a set of documents related to billing at <a href="https://www.iciq.org/"><i>Institut Català d'Investigació Química</i> (ICIQ)</a>.</li>
+        <li>A periodic workflow runs on a schedule and also reacts to the upload of new input documents.</li>
+        <li>Its basic operation is the merging of each bill with its corresponding bank proof.</li>
+        <li>After that stage, the merged documents are archived against the accounting (economical) spreadsheets of every unit.</li>
+        <li>Packaged with Docker and a Makefile-driven build; documented at <a href="https://iciq-dmp.github.io/justifactu-docs/">iciq-dmp.github.io/justifactu-docs</a>.</li>
+      </ul>
+      <h5 align="center">
+        <br>
+        Used technologies:
+        <br>
+        <a href="https://www.python.org/" target="_blank" rel="noreferrer">
+          <img src=".github/img/python.svg" alt="python" width="60" height="60"/>
+        </a>
+        <a href="https://www.docker.com/" target="_blank" rel="noreferrer">
+          <img src=".github/img/docker.svg" alt="docker" width="60" height="60"/>
+        </a>
+        <a href="https://www.gnu.org/software/make/manual/make.html" target="_blank" rel="noreferrer">
+          <img src=".github/img/make.jpeg" alt="GNU make" width="60" height="60"/>
+        </a>
+        <a href="https://docs.github.com/actions" target="_blank" rel="noreferrer">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset=".github/img/github_actions_w.png">
+            <source media="(prefers-color-scheme: light)" srcset=".github/img/github-actions.svg">
+            <img src=".github/img/github-actions.svg" alt="github-actions" width="60" height="60"/>
+          </picture>
+        </a>
+        <a href="https://www.microsoft.com/microsoft-365" target="_blank" rel="noreferrer">
+          <img src=".github/img/microsoft-365.svg" alt="Microsoft 365" width="60" height="60"/>
+        </a>
+        <a href="https://powerautomate.microsoft.com/" target="_blank" rel="noreferrer">
+          <img src=".github/img/microsoft-power-automate.svg" alt="Power Automate" width="60" height="60"/>
+        </a>
+        <a href="https://www.microsoft.com/sharepoint" target="_blank" rel="noreferrer">
+          <img src=".github/img/microsoft-sharepoint.svg" alt="SharePoint" width="60" height="60"/>
+        </a>
+        <a href="https://www.microsoft.com/onedrive" target="_blank" rel="noreferrer">
+          <img src=".github/img/microsoft-onedrive.svg" alt="OneDrive" width="60" height="60"/>
+        </a>
+        <a href="https://www.kernel.org/linux.html" target="_blank" rel="noreferrer">
+          <img src=".github/img/linux.svg" alt="Linux" width="60" height="60"/>
+        </a>
+      </h5>
+    </details>
+    <details>
+      <summary id="project_imarina-load-researchers">
+        imarina-load-researchers
+      </summary>
+      <!--<p align="center">
+        <img src=".github/img/imarina-load-researchers.png" alt="ICIQ-DMP / imarina-load-researchers logo"/>
+      </p>-->
+      <p align="center">
+        <a href="https://github.com/ICIQ-DMP/imarina-load-researchers">Repository</a>
+      </p>
+      <p align="center">
+        <a href="https://iciq-dmp.github.io/imarina-load-researchers-docs">Web page</a>
+      </p>
+      <i> November 2025 - Present </i>
+      <ul>
+        <li>Microsoft Cloud Native automation that builds the spreadsheet used to update the researchers in the <i>iMarina</i> iPublic service, a CRIS (Current Research Information System) that lists the research done at an institution together with research data and statistics.</li>
+        <li>Starts from the latest load to iMarina plus a bulk of data from the A3 database, a snapshot of the ICIQ personnel at a given time.</li>
+        <li>Removes researchers that have left, updates the data of researchers that changed position within ICIQ and adds new ICIQ researchers into the spreadsheet.</li>
+        <li>Performs translation, standardization and curation checks over the data before the upload.</li>
+        <li>The workflow is triggered by a user through Microsoft Forms; Power Automate then asks the iMarina admin to run the actual Python code, which uploads the result to the iMarina server over SFTP.</li>
+        <li>Uses almost the same tooling as Justicier, with the differences required by this problem.</li>
+      </ul>
+      <h5 align="center">
+        <br>
+        Used technologies:
+        <br>
+        <a href="https://www.python.org/" target="_blank" rel="noreferrer">
+          <img src=".github/img/python.svg" alt="python" width="60" height="60"/>
+        </a>
+        <a href="https://www.docker.com/" target="_blank" rel="noreferrer">
+          <img src=".github/img/docker.svg" alt="docker" width="60" height="60"/>
+        </a>
+        <a href="https://www.gnu.org/software/make/manual/make.html" target="_blank" rel="noreferrer">
+          <img src=".github/img/make.jpeg" alt="GNU make" width="60" height="60"/>
+        </a>
+        <a href="https://www.microsoft.com/microsoft-365" target="_blank" rel="noreferrer">
+          <img src=".github/img/microsoft-365.svg" alt="Microsoft 365" width="60" height="60"/>
+        </a>
+        <a href="https://www.microsoft.com/microsoft-365/microsoft-forms" target="_blank" rel="noreferrer">
+          <img src=".github/img/microsoft-forms.svg" alt="Microsoft Forms" width="60" height="60"/>
+        </a>
+        <a href="https://powerautomate.microsoft.com/" target="_blank" rel="noreferrer">
+          <img src=".github/img/microsoft-power-automate.svg" alt="Power Automate" width="60" height="60"/>
+        </a>
+        <a href="https://www.microsoft.com/sharepoint" target="_blank" rel="noreferrer">
+          <img src=".github/img/microsoft-sharepoint.svg" alt="SharePoint" width="60" height="60"/>
+        </a>
+        <a href="https://www.kernel.org/linux.html" target="_blank" rel="noreferrer">
+          <img src=".github/img/linux.svg" alt="Linux" width="60" height="60"/>
+        </a>
+      </h5>
+    </details>
+    <details>
+      <summary id="project_ICIQ-DMP-docs">
+        ICIQ-DMP docs
+      </summary>
+      <!--<p align="center">
+        <img src=".github/img/ICIQ-DMP.png" alt="ICIQ-DMP / docs" width="200" height="162"/>
+      </p>-->
+      <p align="center">
+        <a href="https://github.com/ICIQ-DMP/docs">Repository</a>
+      </p>
+      <i> June 2026 - Present </i>
+      <ul>
+        <li>Composite repository that aggregates the documentation of all the ICIQ-DMP projects, including Justicier, Justifactu, imarina-load-researchers and eChempad.</li>
+        <li>Pulls together the per-project documentation sites (<code>justicier-docs</code>, <code>justifactu-docs</code>, <code>imarina-load-researchers-docs</code>, ...).</li>
+        <li>Built with MkDocs and published with GitHub Pages.</li>
+        <li>Public per-project sites: <a href="https://iciq-dmp.github.io/justicier-docs/">justicier-docs</a>, <a href="https://iciq-dmp.github.io/imarina-load-researchers-docs">imarina-load-researchers-docs</a> and <a href="https://iciq-dmp.github.io/justifactu-docs/">justifactu-docs</a>.</li>
+      </ul>
+      <h5 align="center">
+        <br>
+        Used technologies:
+        <br>
+        <a href="https://www.markdownguide.org/getting-started/" target="_blank" rel="noreferrer">
+          <img src=".github/img/markdown.png" alt="MarkDown" width="60" height="60"/>
+        </a>
+        <a href="https://docs.github.com/actions" target="_blank" rel="noreferrer">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset=".github/img/github_actions_w.png">
+            <source media="(prefers-color-scheme: light)" srcset=".github/img/github-actions.svg">
+            <img src=".github/img/github-actions.svg" alt="github-actions" width="60" height="60"/>
+          </picture>
+        </a>
+        <a href="https://pages.github.com/" target="_blank" rel="noreferrer">
+          <img src=".github/img/git.svg" alt="GitHub Pages" width="60" height="60"/>
+        </a>
+        <a href="https://www.docker.com/" target="_blank" rel="noreferrer">
+          <img src=".github/img/docker.svg" alt="docker" width="60" height="60"/>
+        </a>
+      </h5>
     </details>
     <br><br>
     </details>
@@ -668,6 +821,27 @@ If you want to copy me that is a good place to start-->
     <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src=".github/img/git.svg" alt="git" width="60" height="60"/> </a>
     </h5>	
     </details>
+    <details>
+    <summary>
+        Trigenic Interaction Predictor
+    </summary>
+    <!--<p align="center">
+        <img src=".github/img/TrigenicInteractionPredictor.png" alt="Screenshot of the Trigenic Interaction Predictor" width="1057" height="856"/>
+    </p>-->
+    <p align="center">
+    <a href="https://github.com/AleixMT/TrigenicInteractionPredictor">Repository</a>
+    </p>
+    <i> June 2018 - September 2018 </i>
+    <ul>
+        <li>Big-data algorithm in Python that processes the genetic-interaction data of <i>Saccharomyces cerevisiae</i> with a Mixed-Membership Stochastic Block Model (MMSBM) and predicts the likelihood of non-observed interactions between triplets of genes.</li>
+        <li>Runs additional validation of the fitness of the model against the dataset and offers some data visualization of the results.</li>
+        <li>Started as my Bioinformatics final degree project in the SEES:lab research group (Sales-Pardo &amp; Guimerà); work continued afterwards and contributed to a 2023 PNAS publication on hyperedge prediction in complex networks.</li>
+    </ul>
+    <h5 align="center"> <br> Used technologies: <br>
+    <a href="https://www.python.org/" target="_blank" rel="noreferrer"> <img src=".github/img/python.svg" alt="python" width="60" height="60"/> </a>
+    <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src=".github/img/git.svg" alt="git" width="60" height="60"/> </a>
+    </h5>	
+    </details>
     <br><br>
     </details>
     <br>
@@ -741,6 +915,29 @@ If you want to copy me that is a good place to start-->
         <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src=".github/img/pytorch.svg" alt="pytorch" width="60" height="60"/> </a>
         <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src=".github/img/nodejs.svg" alt="nodejs" width="60" height="60"/> </a>
         <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src=".github/img/react.svg" alt="react" width="60" height="60"/> </a>
+        <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src=".github/img/react.svg" alt="react native" width="60" height="60"/> </a>
+        <a href="https://numpy.org/" target="_blank" rel="noreferrer">
+        <picture>
+        <source media="(prefers-color-scheme: dark)" srcset=".github/img/numpy_w.svg">
+        <source media="(prefers-color-scheme: light)" srcset=".github/img/numpy.svg">
+        <img src=".github/img/numpy.svg" alt="numpy" width="60" height="60"/>
+        </picture>
+        </a>
+        <a href="https://pptr.dev/" target="_blank" rel="noreferrer"> <img src=".github/img/puppeteer.svg" alt="puppeteer" width="60" height="60"/> </a>
+        <a href="https://handlebarsjs.com/" target="_blank" rel="noreferrer">
+        <picture>
+        <source media="(prefers-color-scheme: dark)" srcset=".github/img/handlebars_w.svg">
+        <source media="(prefers-color-scheme: light)" srcset=".github/img/handlebars.svg">
+        <img src=".github/img/handlebars.svg" alt="handlebars" width="60" height="60"/>
+        </picture>
+        </a>
+        <a href="https://expo.dev/" target="_blank" rel="noreferrer">
+        <picture>
+        <source media="(prefers-color-scheme: dark)" srcset=".github/img/expo_w.svg">
+        <source media="(prefers-color-scheme: light)" srcset=".github/img/expo.svg">
+        <img src=".github/img/expo.svg" alt="expo" width="60" height="60"/>
+        </picture>
+        </a>
     </p>
     <h5 align="center">Databases:</h5>
     <p align="center"> 
@@ -765,6 +962,13 @@ If you want to copy me that is a good place to start-->
         <a href="https://www.microsoft.com/es-es/software-download/windows10" target="_blank" rel="noreferrer"> <img src=".github/img/windows.svg" alt="Windows" width="60" height="60"/> </a> 
         <a href="https://fedoraproject.org/" target="_blank" rel="noreferrer"> <img src=".github/img/fedora.svg" alt="Ubuntu" width="60" height="60"/> </a> 
         <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src=".github/img/android.svg" alt="android" width="60" height="60"/> </a>
+        <a href="https://www.apple.com/ios/" target="_blank" rel="noreferrer">
+        <picture>
+        <source media="(prefers-color-scheme: dark)" srcset=".github/img/apple_w.svg">
+        <source media="(prefers-color-scheme: light)" srcset=".github/img/apple.svg">
+        <img src=".github/img/apple.svg" alt="iOS" width="60" height="60"/>
+        </picture>
+        </a>
         <a href="https://www.debian.org/" target="_blank" rel="noreferrer">
         <picture>
         <source media="(prefers-color-scheme: dark)" srcset=".github/img/debian_w.png">
@@ -826,6 +1030,8 @@ If you want to copy me that is a good place to start-->
             </picture>
 	</a>
         <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src=".github/img/kubernetes.svg" alt="kubernetes" width="60" height="60"/> </a>
+        <a href="https://podman.io/" target="_blank" rel="noreferrer"> <img src=".github/img/podman.svg" alt="podman" width="60" height="60"/> </a>
+        <a href="https://www.vaultproject.io/" target="_blank" rel="noreferrer"> <img src=".github/img/vault.svg" alt="HashiCorp Vault" width="60" height="60"/> </a>
     </p>
     <h5 align="center">Tools:</h5>
     <p align="center"> 
@@ -871,6 +1077,13 @@ If you want to copy me that is a good place to start-->
         </a>
 	</a>
         <a href="https://gradle.org/" target="_blank" rel="noreferrer"> <img src=".github/img/gradle.png" alt="gradle" width="60" height="60"/> </a>
+        <a href="https://cli.github.com/" target="_blank" rel="noreferrer">
+        <picture>
+        <source media="(prefers-color-scheme: dark)" srcset=".github/img/github_w.svg">
+        <source media="(prefers-color-scheme: light)" srcset=".github/img/github.svg">
+        <img src=".github/img/github.svg" alt="GitHub CLI" width="60" height="60"/>
+        </picture>
+        </a>
     </p>
     <h5 align="center">Cloud & serverless:</h5>
     <p align="center"> 
@@ -930,7 +1143,9 @@ If you want to copy me that is a good place to start-->
             e-PEMICU: an e-Health Platform to Support Early Mobilisation in Intensive Care Units
         </summary>
         <br>
-        <i>Martinez-Balleste, A., Gimeno, P., Marine, A., Batista, E., & Solanas, A.</i> (2019). <b>e-PEMICU: an e-Health Platform to Support Early Mobilisation in Intensive Care Units</b>. En 2019 10th International Conference on Information, Intelligence, Systems and Applications (IISA). 2019 10th International Conference on Information, Intelligence, Systems and Applications (IISA). IEEE.
+        <i>Martinez-Balleste, A., Gimeno, P., Marine, A., Batista, E., & Solanas, A.</i> (2019). <b>e-PEMICU: an e-Health Platform to Support Early Mobilisation in Intensive Care Units</b>. In 2019 10th International Conference on Information, Intelligence, Systems and Applications (IISA), Patras, Greece, 15–17 July 2019 (pp. 1–6). IEEE.
+        <br>
+        Grew out of my second final degree project, an exhaustive study of Human Activity Recognition (HAR) techniques to support early mobilisation in Intensive Care Units.
         <br>
         <a href="https://doi.org/10.1109/iisa.2019.8900718"><img src=".github/img/publication-iisa.2019.8900718.svg" alt="Badge for the e-PEMICU"></a>
         <br>
