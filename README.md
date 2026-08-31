@@ -68,12 +68,184 @@ If you want to copy me that is a good place to start-->
 
 
 
-<!-- My projects -->
+<!-- Organizations -->
 <details>
-	<summary>
-		💼 My projects: 
-	</summary>
-	<br>
+    <summary>
+        🏘 My organizations:
+    </summary>
+    <br>
+    <details>
+        <summary>
+            Association of Biotechnologists of Catalonia (ASBTEC)
+        </summary>
+        <p align="center">
+            <img src=".github/img/asbtec.png" alt="ASBTEC logo" width="200" height="200"/>
+        </p>
+        <p align="center">
+            <a href="https://github.com/ASBTEC">github.com/ASBTEC</a>
+        </p>
+        <p align="center">
+            <a href="https://ASBTEC.cat/">ASBTEC.cat</a>
+        </p>
+        <ul>
+            <li>
+                ASBTEC is a non-profit organization formed by professionals and students in Biotechnology.
+            </li> 
+            <li>
+                ASBTEC is the entity of reference for professionals and students of Biotechnology in Catalonia, capable 
+                of gathering and energizing all this human potential to donate money to a collaborative group for 
+                Biotechnology and for Biotechnology.
+            </li>
+            <li>
+                ASBTEC has the mission of promoting the figure of Biotechnology and Biotechnology among the different 
+                actors in the sector (administration, employers and society), ensuring quality and continuous training 
+                for Biotechnology, creating a space that facilitates the exchange of ideas, projects and promote the 
+                development of a collaborative group both nationally and internationally.
+            </li>
+            <li>
+                This GitHub organization is used to store all the files related to programming projects in ASBTEC, 
+                such as the R course.
+            </li>
+            <li>
+                Currently, I am part of the <a href="https://asbtec.cat/quisom/junta-directiva/">board of directors</a> 
+                of this organization, in which I am the informatics responsible.
+            </li>
+            <li>
+                As the informatics responsible my responsibilities were maintaining our web page made with WordPress, 
+                maintain our Google Workspace organization,
+                solve problems that users may have and take care of internal projects such as the migration of email 
+                accounts to the Google Suite, the automatic creation of email signatures for the board of directors or 
+                the automatic creation of course certificates.
+            </li>
+        </ul>	
+    <br><br>
+    </details>
+    <details>
+        <summary>
+            Equipaments Hosteleria Salou (EHS)
+        </summary>
+        <p align="center">
+            <img src=".github/img/ehs.png" alt="EHS logo" width="200" height="200"/>
+        </p>
+        <p align="center">
+            <a href="https://github.com/Equipaments-Hosteleria-Salou">github.com/Equipaments-Hosteleria-Salou</a>
+        </p>
+        <p align="center">
+            <a href="https://www.menajeymas.com/es/equipaments-hosteleria-salou">menajeymas.com</a>
+        </p>
+        <ul>
+            <li>
+                Equipaments Hosteleria Salou is an enterprise established in Salou and Vila-Seca specialized in high 
+                quality hostelry.  
+            </li>
+            <li>
+                Equipaments Hosteleria Salou is the official supplier of hostelry material in the province of 
+                Tarragona. Its clients are hotels, taverns, schools, hospitals, restaurants and similar types of 
+                business throughout the province.
+            </li>
+            <li>
+                It also does sell to individuals through both physical and online shops.
+            </li>
+            <li>
+                During the pandemic Equipaments Hosteleria Salou suffered a ransomware attack that required disaster 
+                mitigation and forced to change drastically its computer infrastructure to increase its security. I 
+                performed the required actions to recover the data and restore the service of its computer 
+                infrastructure as soon as possible and with the minimum friction possible for the users. 
+            </li>
+            <li>
+                This GitHub organization contains projects to administer the Windows machines of this business and 
+                also some automated functionalities that the employees may need. 
+            </li>
+        </ul>	
+    <br><br>
+    </details>
+    <details>
+        <summary>
+            Gua-tk software
+        </summary>
+        <p align="center">
+            <img src=".github/img/customizer.png" alt="The Linux Auto Customizer logo" width="200" height="200"/>
+        </p>
+        <p align="center">
+            <a href="https://github.com/Gua-tk">github.com/Gua-tk</a>
+        </p>
+        <ul>
+            <li>
+                Gua-tk is an organization created to store all the projects that are related to the 
+                Linux-Auto-Customizer software, which is my main open-source project.
+            </li>
+            <li>
+                The main repository of the organization is the <a href="https://github.com/Gua-tk/Linux-Auto-Customizer">Linux-Auto-Customizer project</a>.
+                You can take a look to the details of this project in 
+                <a href="#project_Linux-Auto-Customizer">this section</a> of this readme.
+            </li>
+            <li>
+                It contains different repositories that are related with the Linux-Auto-Customizer project in some way.
+            </li>
+            <li>
+                For example, we have the <a href="https://github.com/Gua-tk/converters">converters project</a>, which 
+                ended up as an installable feature in the Linux-Auto-Customizer software.
+            </li>
+            <li>
+                We also have the <a href="https://github.com/Gua-tk/Wallpapers">wallpaper project</a>, which 
+                is used to store the wallpapers for the "wallpapers" feature from the Linux-Auto-Customizer software.
+            </li>
+        </ul>	
+	<details>
+		<summary id="project_Linux-Auto-Customizer">
+			Linux Auto Customizer
+		</summary> 
+		<p align="center">
+		  <img src=".github/img/customizer.png" alt="Linux Auto Customizer logo" width="250" height="290"/>
+		</p>
+		<p align="center">
+		  <a href="https://github.com/Gua-tk/Linux-Auto-Customizer">Repository</a>
+		</p>
+		<i> May 2019 - Present </i>
+        <ul>
+            <li>Utility to automate, manage and maintain installations and customizations across all you Linux machines.</li>
+            <li>Contains almost 300 pre-coded installations and customizations that you can use <i>out-of-the-box.</i></li>
+            <li>Compatibility with Windows through <a href="https://learn.microsoft.com/en-us/windows/wsl/install">WSL2</a> and <a href="https://git-scm.com/downloads">git bash</a>.</li>
+            <li>Compatibility with Android through <a href="https://f-droid.org/en/packages/com.termux/">Termux.</a></li>
+            <li><a href="https://github.com/Gua-tk/Linux-Auto-Customizer/wiki/Getting-started">Check out how to start using it</a> or <a href="https://github.com/Gua-tk/Linux-Auto-Customizer/blob/master/doc/FEATURES.md">check the installations that are already implemented</a>.</li>
+        </ul>
+        <h5 align="center"> 
+            <br> 
+            Used technologies:
+            <br> 
+            <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src=".github/img/bash.png" alt="bash" width="60" height="60"/> </a> 
+	    <a href="https://www.freedesktop.org/wiki/" target="_blank" rel="noreferrer">
+	    	<picture>
+	                <source media="(prefers-color-scheme: dark)" srcset=".github/img/freedesktop_w.png">
+			<source media="(prefers-color-scheme: light)" srcset=".github/img/freedesktop.svg">
+	                <img src=".github/img/freedesktop.svg" alt="freedesktop" width="60" height="60"/> 
+            	</picture>
+	    </a>
+        </h5>
+	</details>
+    <br><br>
+    </details>
+    <details>
+        <summary>
+            ICIQ-DMP
+        </summary>
+        <p align="center">
+            <img src=".github/img/ICIQ-DMP.png" alt="ICIQ-DMP documentation page" width="200" height="162"/>
+        </p>
+        <p align="center">
+            <a href="https://github.com/ICIQ-DMP">github.com/ICIQ-DMP</a>
+        </p>
+        <ul>
+            <li>
+                GitHub organization of the data management and digitalization project at <a href="https://www.iciq.org/"><i>Institut Català d'Investigació Química</i> (ICIQ)</a>.
+            </li>
+            <li>
+                It groups the eChempad platform, its documentation site and automation tools such as Justicier that support the research data lifecycle at ICIQ.
+            </li>
+            <li>
+                I develop and maintain these projects as part of the digitalization team at ICIQ.
+            </li>
+        </ul>
     <details>
       <summary id="project_Justicier">
         Justicier
@@ -158,38 +330,6 @@ If you want to copy me that is a good place to start-->
         </a>
       </h5>
     </details>
-	<details>
-		<summary id="project_Linux-Auto-Customizer">
-			Linux Auto Customizer
-		</summary> 
-		<p align="center">
-		  <img src=".github/img/customizer.png" alt="Linux Auto Customizer logo" width="250" height="290"/>
-		</p>
-		<p align="center">
-		  <a href="https://github.com/Gua-tk/Linux-Auto-Customizer">Repository</a>
-		</p>
-		<i> May 2019 - Present </i>
-        <ul>
-            <li>Utility to automate, manage and maintain installations and customizations across all you Linux machines.</li>
-            <li>Contains almost 300 pre-coded installations and customizations that you can use <i>out-of-the-box.</i></li>
-            <li>Compatibility with Windows through <a href="https://learn.microsoft.com/en-us/windows/wsl/install">WSL2</a> and <a href="https://git-scm.com/downloads">git bash</a>.</li>
-            <li>Compatibility with Android through <a href="https://f-droid.org/en/packages/com.termux/">Termux.</a></li>
-            <li><a href="https://github.com/Gua-tk/Linux-Auto-Customizer/wiki/Getting-started">Check out how to start using it</a> or <a href="https://github.com/Gua-tk/Linux-Auto-Customizer/blob/master/doc/FEATURES.md">check the installations that are already implemented</a>.</li>
-        </ul>
-        <h5 align="center"> 
-            <br> 
-            Used technologies:
-            <br> 
-            <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src=".github/img/bash.png" alt="bash" width="60" height="60"/> </a> 
-	    <a href="https://www.freedesktop.org/wiki/" target="_blank" rel="noreferrer">
-	    	<picture>
-	                <source media="(prefers-color-scheme: dark)" srcset=".github/img/freedesktop_w.png">
-			<source media="(prefers-color-scheme: light)" srcset=".github/img/freedesktop.svg">
-	                <img src=".github/img/freedesktop.svg" alt="freedesktop" width="60" height="60"/> 
-            	</picture>
-	    </a>
-        </h5>
-	</details>
     <details>
     <summary>
         eChempad
@@ -248,70 +388,6 @@ If you want to copy me that is a good place to start-->
     </details>
     <details>
     <summary>
-        Problemas Computadores
-    </summary>
-    <p align="center">
-        <img src=".github/img/Problemas-Computadores.jpg" alt="Logo repository Problemas de Computadores" width="250" height="235"/>
-    </p>
-    <p align="center">
-    <a href="https://github.com/vidwise/Problemas-Computadores">Repository</a>
-    </p>
-    <i> January 2022 - Present </i>
-    <ul>
-        <li>Repository for the solutions of the problems from the subject <i>Computers</i> of the degree of <i>Computer Science</i> from the <a href="https://www.urv.cat/"><i>Universitat Rovira i Virgili</i> (URV)</a>.</li>
-        <li>These problems are exercises of programming in the C language and assembly ARM in which one or more peripheral devices need to be synced with the CPUs of the Nintendo DS using interruptions or other synchronization mechanisms.</li>
-        <li>This project was developed originally for my freelance teaching lessons in this subject, but it ended up as a collaboration with the teachers <a href="https://github.com/AreyFerreroRamos">@AreyFerreroRamos</a> and <a href="https://github.com/annaju128">@annaju128</a> and with some students that contributed with their solutions.</li>
-        <li>Currently, at 14/03/2024, we have 39 problems, which 15 have been fully solved by the subject's teacher and 10 have been solved by us with different levels of completion.</li>
-    </ul>
-    <h5 align="center"> <br> Used technologies: <br>
-    <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src=".github/img/c.svg" alt="c" width="60" height="60"/> </a>
-    <a href="https://en.wikipedia.org/wiki/Assembly_language" target="_blank" rel="noreferrer"> <img src=".github/img/assembly.png" alt="assembly" width="60" height="60"/></a>
-    <a href="https://www.nintendo.es/Nintendo-DS/Gama-de-consolas-Nintendo-DS-Pagina-web-oficial-de-Nintendo-Iberica-Nintendo-DS-Nintendo-DSi-Nintendo-DSi-XL-116380.html" target="_blank" rel="noreferrer"> 
-	<picture>
-		<source media="(prefers-color-scheme: dark)" srcset=".github/img/NDS_w.png">
-		<source media="(prefers-color-scheme: light)" srcset=".github/img/NDS.png">
-		<img src=".github/img/NDS.png" alt="nds" width="60" height="60"/> 
-	</picture>
-    </a> 
-    <a href="https://www.markdownguide.org/getting-started/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Antu_text-x-markdown.svg/512px-Antu_text-x-markdown.svg.png" alt="MarkDown" width="60" height="60"/> </a>
-    <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="60" height="60"/> </a>
-    <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src=".github/img/git.svg" alt="git" width="60" height="60"/> </a> 
-    </h5>	
-    </details>
-    <details>
-    <summary>
-        GarlicOS
-    </summary>
-    <p align="center">
-        <img src=".github/img/GarlicOS.png" alt="Image with demo of GarlicOS in action" width="398" height="666"/>
-    </p>
-    <p align="center">
-    <a href="https://github.com/URV-BioGEI/GarlicOS">Repository</a>
-    </p>
-    <i> August 2017 - January 2018 </i>
-    <ul>
-        <li>Functional operating system for Nintendo DS developed as exercise for the subject <i>Operating Systems Structure</i> from the degree of <i>Computer Science</i> of <a href="https://www.urv.cat/"><i>Universitat Rovira i Virgili</i> (URV)</a>.</li>
-        <li>Developed using the C programming language and ARM assembly.</li>
-        <li>The system can execute binary programs and offers an API of functions to access different hardware and system resources from the programs such as memory management, virtual keyboard, graphical window navigation and process multiplexing.</li>
-        <li>First phase of development is completed in the branch <i>fase1</i> with the parts of all programmers (processes, graphics, memory and keyboard).</li>
-        <li>Second phase of development is in the branch <i>fase2</i> with the parts of programmers of processes, graphics and keyboard.</li>
-        <li>I am looking for help to merge the part of the memory programmer into phase 2 to end the project.</li>
-    </ul>
-    <h5 align="center"> <br> Used technologies: <br>
-    <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src=".github/img/c.svg" alt="c" width="60" height="60"/> </a>
-    <a href="https://en.wikipedia.org/wiki/Assembly_language" target="_blank" rel="noreferrer"> <img src=".github/img/assembly.png" alt="assembly" width="60" height="60"/></a>
-    <a href="https://www.nintendo.es/Nintendo-DS/Gama-de-consolas-Nintendo-DS-Pagina-web-oficial-de-Nintendo-Iberica-Nintendo-DS-Nintendo-DSi-Nintendo-DSi-XL-116380.html" target="_blank" rel="noreferrer"> 
-	<picture>
-		<source media="(prefers-color-scheme: dark)" srcset=".github/img/NDS_w.png">
-		<source media="(prefers-color-scheme: light)" srcset=".github/img/NDS.png">
-		<img src=".github/img/NDS.png" alt="nds" width="60" height="60"/> 
-	</picture>
-    </a> 
-    <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src=".github/img/git.svg" alt="git" width="60" height="60"/> </a> 
-    </h5>	
-    </details>
-    <details>
-    <summary>
         ICIQ-DMP.github.io
     </summary>
     <p align="center">
@@ -346,7 +422,121 @@ If you want to copy me that is a good place to start-->
     <a href="https://ubuntu.com/" target="_blank" rel="noreferrer"> <img src=".github/img/ubuntu.svg" alt="Ubuntu" width="60" height="60"/> </a>
     </h5>	
     </details>
-<!-- here -->
+    <br><br>
+    </details>
+    <details>
+        <summary>
+            URV-BioGEI
+        </summary>
+        <p align="center">
+            <a href="https://github.com/URV-BioGEI">github.com/URV-BioGEI</a>
+        </p>
+        <ul>
+            <li>
+                GitHub organization linked to <a href="https://www.urv.cat/"><i>Universitat Rovira i Virgili</i> (URV)</a> that hosts coursework projects from the degree of <i>Computer Science</i>.
+            </li>
+            <li>
+                It contains the GarlicOS project, a functional operating system for Nintendo DS built for the subject <i>Operating Systems Structure</i>.
+            </li>
+        </ul>
+    <details>
+    <summary>
+        GarlicOS
+    </summary>
+    <p align="center">
+        <img src=".github/img/GarlicOS.png" alt="Image with demo of GarlicOS in action" width="398" height="666"/>
+    </p>
+    <p align="center">
+    <a href="https://github.com/URV-BioGEI/GarlicOS">Repository</a>
+    </p>
+    <i> August 2017 - January 2018 </i>
+    <ul>
+        <li>Functional operating system for Nintendo DS developed as exercise for the subject <i>Operating Systems Structure</i> from the degree of <i>Computer Science</i> of <a href="https://www.urv.cat/"><i>Universitat Rovira i Virgili</i> (URV)</a>.</li>
+        <li>Developed using the C programming language and ARM assembly.</li>
+        <li>The system can execute binary programs and offers an API of functions to access different hardware and system resources from the programs such as memory management, virtual keyboard, graphical window navigation and process multiplexing.</li>
+        <li>First phase of development is completed in the branch <i>fase1</i> with the parts of all programmers (processes, graphics, memory and keyboard).</li>
+        <li>Second phase of development is in the branch <i>fase2</i> with the parts of programmers of processes, graphics and keyboard.</li>
+        <li>I am looking for help to merge the part of the memory programmer into phase 2 to end the project.</li>
+    </ul>
+    <h5 align="center"> <br> Used technologies: <br>
+    <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src=".github/img/c.svg" alt="c" width="60" height="60"/> </a>
+    <a href="https://en.wikipedia.org/wiki/Assembly_language" target="_blank" rel="noreferrer"> <img src=".github/img/assembly.png" alt="assembly" width="60" height="60"/></a>
+    <a href="https://www.nintendo.es/Nintendo-DS/Gama-de-consolas-Nintendo-DS-Pagina-web-oficial-de-Nintendo-Iberica-Nintendo-DS-Nintendo-DSi-Nintendo-DSi-XL-116380.html" target="_blank" rel="noreferrer"> 
+	<picture>
+		<source media="(prefers-color-scheme: dark)" srcset=".github/img/NDS_w.png">
+		<source media="(prefers-color-scheme: light)" srcset=".github/img/NDS.png">
+		<img src=".github/img/NDS.png" alt="nds" width="60" height="60"/> 
+	</picture>
+    </a> 
+    <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src=".github/img/git.svg" alt="git" width="60" height="60"/> </a> 
+    </h5>	
+    </details>
+    <br><br>
+    </details>
+    <details>
+        <summary>
+            VidWise
+        </summary>
+        <p align="center">
+            <a href="https://github.com/vidwise">github.com/vidwise</a>
+        </p>
+        <ul>
+            <li>
+                GitHub organization that groups personal and freelance teaching projects.
+            </li>
+            <li>
+                It hosts the <i>Problemas de Computadores</i> repository, a collection of solved exercises for the <i>Computers</i> subject of the degree of <i>Computer Science</i> at <a href="https://www.urv.cat/"><i>Universitat Rovira i Virgili</i> (URV)</a>.
+            </li>
+        </ul>
+    <details>
+    <summary>
+        Problemas Computadores
+    </summary>
+    <p align="center">
+        <img src=".github/img/Problemas-Computadores.jpg" alt="Logo repository Problemas de Computadores" width="250" height="235"/>
+    </p>
+    <p align="center">
+    <a href="https://github.com/vidwise/Problemas-Computadores">Repository</a>
+    </p>
+    <i> January 2022 - Present </i>
+    <ul>
+        <li>Repository for the solutions of the problems from the subject <i>Computers</i> of the degree of <i>Computer Science</i> from the <a href="https://www.urv.cat/"><i>Universitat Rovira i Virgili</i> (URV)</a>.</li>
+        <li>These problems are exercises of programming in the C language and assembly ARM in which one or more peripheral devices need to be synced with the CPUs of the Nintendo DS using interruptions or other synchronization mechanisms.</li>
+        <li>This project was developed originally for my freelance teaching lessons in this subject, but it ended up as a collaboration with the teachers <a href="https://github.com/AreyFerreroRamos">@AreyFerreroRamos</a> and <a href="https://github.com/annaju128">@annaju128</a> and with some students that contributed with their solutions.</li>
+        <li>Currently, at 14/03/2024, we have 39 problems, which 15 have been fully solved by the subject's teacher and 10 have been solved by us with different levels of completion.</li>
+    </ul>
+    <h5 align="center"> <br> Used technologies: <br>
+    <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src=".github/img/c.svg" alt="c" width="60" height="60"/> </a>
+    <a href="https://en.wikipedia.org/wiki/Assembly_language" target="_blank" rel="noreferrer"> <img src=".github/img/assembly.png" alt="assembly" width="60" height="60"/></a>
+    <a href="https://www.nintendo.es/Nintendo-DS/Gama-de-consolas-Nintendo-DS-Pagina-web-oficial-de-Nintendo-Iberica-Nintendo-DS-Nintendo-DSi-Nintendo-DSi-XL-116380.html" target="_blank" rel="noreferrer"> 
+	<picture>
+		<source media="(prefers-color-scheme: dark)" srcset=".github/img/NDS_w.png">
+		<source media="(prefers-color-scheme: light)" srcset=".github/img/NDS.png">
+		<img src=".github/img/NDS.png" alt="nds" width="60" height="60"/> 
+	</picture>
+    </a> 
+    <a href="https://www.markdownguide.org/getting-started/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Antu_text-x-markdown.svg/512px-Antu_text-x-markdown.svg.png" alt="MarkDown" width="60" height="60"/> </a>
+    <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="60" height="60"/> </a>
+    <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src=".github/img/git.svg" alt="git" width="60" height="60"/> </a> 
+    </h5>	
+    </details>
+    <br><br>
+    </details>
+    <details>
+        <summary>
+            Personal projects (AleixMT)
+        </summary>
+        <p align="center">
+            <a href="https://github.com/AleixMT">github.com/AleixMT</a>
+        </p>
+        <ul>
+            <li>
+                Personal repositories under my own GitHub account that are not tied to any organization.
+            </li>
+            <li>
+                Includes the github-backup tool and the home-server documentation repository.
+            </li>
+        </ul>
     <details>
     <summary>
         github-backup
@@ -378,7 +568,6 @@ If you want to copy me that is a good place to start-->
     </a>
     </h5>	
     </details>
-<!-- here -->
     <details>
     <summary>
         home-server
@@ -420,7 +609,9 @@ If you want to copy me that is a good place to start-->
     </a>    
     </h5>	
     </details>
-<br>
+    <br><br>
+    </details>
+    <br>
 </details>
 
 
@@ -666,133 +857,6 @@ If you want to copy me that is a good place to start-->
         </p>
     </details>
 <br>
-</details>
-
-
-
-<!-- Organizations -->
-<details>
-    <summary>
-        🏘 My organizations:
-    </summary>
-    <br>
-    <details>
-        <summary>
-            Association of Biotechnologists of Catalonia (ASBTEC)
-        </summary>
-        <p align="center">
-            <img src=".github/img/asbtec.png" alt="ASBTEC logo" width="200" height="200"/>
-        </p>
-        <p align="center">
-            <a href="https://github.com/ASBTEC">github.com/ASBTEC</a>
-        </p>
-        <p align="center">
-            <a href="https://ASBTEC.cat/">ASBTEC.cat</a>
-        </p>
-        <ul>
-            <li>
-                ASBTEC is a non-profit organization formed by professionals and students in Biotechnology.
-            </li> 
-            <li>
-                ASBTEC is the entity of reference for professionals and students of Biotechnology in Catalonia, capable 
-                of gathering and energizing all this human potential to donate money to a collaborative group for 
-                Biotechnology and for Biotechnology.
-            </li>
-            <li>
-                ASBTEC has the mission of promoting the figure of Biotechnology and Biotechnology among the different 
-                actors in the sector (administration, employers and society), ensuring quality and continuous training 
-                for Biotechnology, creating a space that facilitates the exchange of ideas, projects and promote the 
-                development of a collaborative group both nationally and internationally.
-            </li>
-            <li>
-                This GitHub organization is used to store all the files related to programming projects in ASBTEC, 
-                such as the R course.
-            </li>
-            <li>
-                Currently, I am part of the <a href="https://asbtec.cat/quisom/junta-directiva/">board of directors</a> 
-                of this organization, in which I am the informatics responsible.
-            </li>
-            <li>
-                As the informatics responsible my responsibilities were maintaining our web page made with WordPress, 
-                maintain our Google Workspace organization,
-                solve problems that users may have and take care of internal projects such as the migration of email 
-                accounts to the Google Suite, the automatic creation of email signatures for the board of directors or 
-                the automatic creation of course certificates.
-            </li>
-        </ul>	
-    </details>
-    <details>
-        <summary>
-            Equipaments Hosteleria Salou (EHS)
-        </summary>
-        <p align="center">
-            <img src=".github/img/ehs.png" alt="EHS logo" width="200" height="200"/>
-        </p>
-        <p align="center">
-            <a href="https://github.com/Equipaments-Hosteleria-Salou">github.com/Equipaments-Hosteleria-Salou</a>
-        </p>
-        <p align="center">
-            <a href="https://www.menajeymas.com/es/equipaments-hosteleria-salou">menajeymas.com</a>
-        </p>
-        <ul>
-            <li>
-                Equipaments Hosteleria Salou is an enterprise established in Salou and Vila-Seca specialized in high 
-                quality hostelry.  
-            </li>
-            <li>
-                Equipaments Hosteleria Salou is the official supplier of hostelry material in the province of 
-                Tarragona. Its clients are hotels, taverns, schools, hospitals, restaurants and similar types of 
-                business throughout the province.
-            </li>
-            <li>
-                It also does sell to individuals through both physical and online shops.
-            </li>
-            <li>
-                During the pandemic Equipaments Hosteleria Salou suffered a ransomware attack that required disaster 
-                mitigation and forced to change drastically its computer infrastructure to increase its security. I 
-                performed the required actions to recover the data and restore the service of its computer 
-                infrastructure as soon as possible and with the minimum friction possible for the users. 
-            </li>
-            <li>
-                This GitHub organization contains projects to administer the Windows machines of this business and 
-                also some automated functionalities that the employees may need. 
-            </li>
-        </ul>	
-    </details>
-    <details>
-        <summary>
-            Gua-tk software
-        </summary>
-        <p align="center">
-            <img src=".github/img/customizer.png" alt="The Linux Auto Customizer logo" width="200" height="200"/>
-        </p>
-        <p align="center">
-            <a href="https://github.com/Gua-tk">github.com/Gua-tk</a>
-        </p>
-        <ul>
-            <li>
-                Gua-tk is an organization created to store all the projects that are related to the 
-                Linux-Auto-Customizer software, which is my main open-source project.
-            </li>
-            <li>
-                The main repository of the organization is the <a href="https://github.com/Gua-tk/Linux-Auto-Customizer">Linux-Auto-Customizer project</a>.
-                You can take a look to the details of this project in 
-                <a href="#project_Linux-Auto-Customizer">this section</a> of this readme.
-            </li>
-            <li>
-                It contains different repositories that are related with the Linux-Auto-Customizer project in some way.
-            </li>
-            <li>
-                For example, we have the <a href="https://github.com/Gua-tk/converters">converters project</a>, which 
-                ended up as an installable feature in the Linux-Auto-Customizer software.
-            </li>
-            <li>
-                We also have the <a href="https://github.com/Gua-tk/Wallpapers">wallpaper project</a>, which 
-                is used to store the wallpapers for the "wallpapers" feature from the Linux-Auto-Customizer software.
-            </li>
-        </ul>	
-    </details>
-    <br>
 </details>
 
 
