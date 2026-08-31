@@ -418,6 +418,39 @@ If you want to copy me that is a good place to start-->
     </a>    
     </h5>	
     </details>
+    <details>
+    <summary>
+        AleixMT
+    </summary>
+    <!--<p align="center">
+        <img src=".github/img/AleixMT.png" alt="Screenshot of the GitHub profile landing page" width="1057" height="856"/>
+    </p>-->
+    <p align="center">
+    <a href="https://github.com/AleixMT/AleixMT">Repository</a>
+    </p>
+    <p align="center">
+    <a href="https://github.com/AleixMT">Web page</a>
+    </p>
+    <i> March 2022 - Present </i>
+    <ul>
+        <li>This very repository: the special <code>AleixMT/AleixMT</code> repo whose <code>README.md</code> is rendered on top of my GitHub profile.</li>
+        <li>Hand-maintained landing page with my projects, technology stacks, organizations and profile stats.</li>
+        <li>Partly bootstrapped with the <a href="https://rahuldkjain.github.io/gh-profile-readme-generator/">GitHub Profile README Generator</a> and heavily customized since then.</li>
+        <li>Acts as the single source of truth for the project list that also feeds my portfolio / CV.</li>
+    </ul>
+    <h5 align="center"> <br> Used technologies: <br>
+    <a href="https://www.markdownguide.org/getting-started/" target="_blank" rel="noreferrer"> <img src=".github/img/markdown.png" alt="MarkDown" width="60" height="60"/> </a>
+    <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src=".github/img/html.svg" alt="html5" width="60" height="60"/> </a>
+    <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src=".github/img/git.svg" alt="git" width="60" height="60"/> </a> 
+     <a href="https://www.github.com" target="_blank" rel="noreferrer">
+	    <picture>
+		<source media="(prefers-color-scheme: dark)" srcset=".github/img/github_actions_w.png">
+		<source media="(prefers-color-scheme: light)" srcset=".github/img/github-actions.svg">
+		<img src=".github/img/github-actions.svg" alt="github-actions" width="60" height="60"/> 
+	    </picture>
+    </a>
+    </h5>	
+    </details>
 <br>
 </details>
 
