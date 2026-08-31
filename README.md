@@ -50,6 +50,7 @@ If you want to copy me that is a good place to start-->
 
 
 <!-- Support and donations -->
+<!--
 <h3 align="center">Support:</h3>
 <p align="center">
     <a href="https://www.buymeacoffee.com/VidWise"> 
@@ -62,6 +63,8 @@ If you want to copy me that is a good place to start-->
     </a>
 </p>
 <br><br>
+-->
+
 
 
 
