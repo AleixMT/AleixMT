@@ -644,6 +644,30 @@ If you want to copy me that is a good place to start-->
     </a>
     </h5>	
     </details>
+    <details>
+    <summary>
+        DataStructures
+    </summary>
+    <!--<p align="center">
+        <img src=".github/img/DataStructures.png" alt="DataStructures logo" width="1057" height="856"/>
+    </p>-->
+    <p align="center">
+    <a href="https://github.com/AleixMT/DataStructures">Repository</a>
+    </p>
+    <i> May 2020 - Present </i>
+    <ul>
+        <li>Personal collection of classic data-structure implementations in C, Java and Python: lists, stacks, queues, hash tables, skip lists, graphs, heaps and trees, each built from first principles with its own runnable test driver.</li>
+        <li>Started as coursework for the <i>Estructura de Dades</i> (Data Structures) course of the <a href="https://www.urv.cat/"><i>Universitat Rovira i Virgili</i> (URV)</a> Computer Science degree, later extended with a Python list hierarchy and a Java double-ended queue.</li>
+        <li>The C tree uses one <code>makefile</code> per module; the Java tree is an IntelliJ project; the Python tree is a small object-oriented <code>List</code> / <code>LinkedList</code> hierarchy.</li>
+    </ul>
+    <h5 align="center"> <br> Used technologies: <br>
+    <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src=".github/img/c.svg" alt="c" width="60" height="60"/> </a>
+    <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src=".github/img/java.svg" alt="java" width="60" height="60"/> </a>
+    <a href="https://www.python.org/" target="_blank" rel="noreferrer"> <img src=".github/img/python.svg" alt="python" width="60" height="60"/> </a>
+    <a href="https://www.gnu.org/software/make/manual/make.html" target="_blank" rel="noreferrer"> <img src=".github/img/make.jpeg" alt="GNU make" width="60" height="60"/> </a>
+    <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src=".github/img/git.svg" alt="git" width="60" height="60"/> </a>
+    </h5>	
+    </details>
     <br><br>
     </details>
     <br>
