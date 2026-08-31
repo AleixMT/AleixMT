@@ -609,6 +609,41 @@ If you want to copy me that is a good place to start-->
     </a>    
     </h5>	
     </details>
+    <details>
+    <summary>
+        AleixMT.github.io
+    </summary>
+    <!--<p align="center">
+        <img src=".github/img/AleixMT.github.io.png" alt="Screenshot of the portfolio website" width="1057" height="856"/>
+    </p>-->
+    <p align="center">
+    <a href="https://github.com/AleixMT/AleixMT.github.io">Repository</a>
+    </p>
+    <p align="center">
+    <a href="https://aleixmt.github.io">Web page</a>
+    </p>
+    <i> September 2022 - Present </i>
+    <ul>
+        <li>Source of my personal portfolio website, a Jekyll site built on the Just the Docs theme and served at <a href="https://aleixmt.github.io">aleixmt.github.io</a>.</li>
+        <li>Every section (studies, skills, jobs, projects, publications, ...) is a Markdown page under <code>_posts/</code>, organised into nested categories.</li>
+        <li>Runs locally with Docker Compose or a native Ruby toolchain; pushes to <code>master</code> auto-deploy through a GitHub Actions Pages workflow.</li>
+        <li>The project section is kept in one-way sync from the <code>portfolio.yml</code> in my portfolio repository.</li>
+    </ul>
+    <h5 align="center"> <br> Used technologies: <br>
+    <a href="https://jekyllrb.com/" target="_blank" rel="noreferrer"> <img src=".github/img/jekyll.svg" alt="jekyll" width="60" height="60"/> </a>
+    <a href="https://www.ruby-lang.org/en/" target="_blank" rel="noreferrer"> <img src=".github/img/ruby.png" alt="ruby" width="60" height="60"/> </a>
+    <a href="https://www.markdownguide.org/getting-started/" target="_blank" rel="noreferrer"> <img src=".github/img/markdown.png" alt="MarkDown" width="60" height="60"/> </a>
+    <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src=".github/img/git.svg" alt="git" width="60" height="60"/> </a> 
+    <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src=".github/img/docker.svg" alt="docker" width="60" height="60"/> </a> 
+     <a href="https://www.github.com" target="_blank" rel="noreferrer">
+	    <picture>
+		<source media="(prefers-color-scheme: dark)" srcset=".github/img/github_actions_w.png">
+		<source media="(prefers-color-scheme: light)" srcset=".github/img/github-actions.svg">
+		<img src=".github/img/github-actions.svg" alt="github-actions" width="60" height="60"/> 
+	    </picture>
+    </a>
+    </h5>	
+    </details>
     <br><br>
     </details>
     <br>
