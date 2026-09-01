@@ -43,7 +43,6 @@ If you want to copy me that is a good place to start-->
         <a href="https://stackoverflow.com/users/7733017" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="AleixMT Stack Overflow profile" height="40" width="40" /></a>
         <a href="https://discord.com/users/518477586523750423" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="AleixMT discord connection" height="40" width="40" /></a>
         <a href="https://dev.to/aleixmt" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/devto.svg" alt="AleixMT dev.to profile" height="40" width="40" /></a>
-        <a href="https://www.leetcode.com/aleixmt" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="AleixMT leetcode profile" height="40" width="40" /></a>
         <a href="https://orcid.org/0000-0001-9273-1203" target="blank"><img align="center" src=".github/img/orcid.svg" alt="aleixMT ORCID file" height="40" width="40" /></a>
     </p>
 
